@@ -1,0 +1,9 @@
+{
+  "meta": {
+    "title": "SpannerCG",
+    "description": "通过本机 Spanner Omni 或回环隧道列出已索引仓库，查询符号定义和相邻关系。只读，不会上传代码或连接云端。"
+  },
+  "spannercg": {
+    "title": "SpannerCG"
+  }
+}

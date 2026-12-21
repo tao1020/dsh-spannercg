@@ -1,0 +1,9 @@
+{
+  "meta": {
+    "title": "SpannerCG",
+    "description": "List indexed repositories and inspect symbol definitions and adjacent edges via local Spanner Omni or a loopback tunnel. Read only; no uploads or cloud backend."
+  },
+  "spannercg": {
+    "title": "SpannerCG"
+  }
+}
