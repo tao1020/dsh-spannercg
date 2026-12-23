@@ -1,10 +1,10 @@
 {
   "name": "dsh-spannercg",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Read local Spanner Omni code graphs from DSH.",
   "type": "module",
   "engines": {
-    "dsh": "^0.3.0-rc.4"
+    "dsh": "^0.3.0-rc.4 || ^0.4.0-alpha.1"
   },
   "exports": {
     ".": "./index.js",
