@@ -2,6 +2,8 @@
 
 A read-only SpannerCG dashboard and agent tools for DeepSeek Harness. Independent community integration, not a Google product.
 
+Requires DeepSeek Harness `0.3.0-rc.4` or `0.4.0-alpha.1` (compatible with both engine lines).
+
 ## Connect
 
 1. Follow the [SpannerCG local Omni guide](https://github.com/cloudspannerecosystem/spannercg#run-locally-with-spanner-omni-instead-of-cloud-spanner) to set up a development instance and index a small, non-sensitive sample repository. Indexing is a separate operation; review source storage and exclusions first.
